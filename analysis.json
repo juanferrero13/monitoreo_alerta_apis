@@ -1,0 +1,86 @@
+{
+    "users": [
+        {
+            "user_id": 1,
+            "name": "Leanne Graham",
+            "email": "Sincere@april.biz",
+            "post_count": 10,
+            "activity_level": "medium"
+        },
+        {
+            "user_id": 2,
+            "name": "Ervin Howell",
+            "email": "Shanna@melissa.tv",
+            "post_count": 10,
+            "activity_level": "medium"
+        },
+        {
+            "user_id": 3,
+            "name": "Clementine Bauch",
+            "email": "Nathan@yesenia.net",
+            "post_count": 10,
+            "activity_level": "medium"
+        },
+        {
+            "user_id": 4,
+            "name": "Patricia Lebsack",
+            "email": "Julianne.OConner@kory.org",
+            "post_count": 10,
+            "activity_level": "medium"
+        },
+        {
+            "user_id": 5,
+            "name": "Chelsey Dietrich",
+            "email": "Lucio_Hettinger@annie.ca",
+            "post_count": 10,
+            "activity_level": "medium"
+        },
+        {
+            "user_id": 6,
+            "name": "Mrs. Dennis Schulist",
+            "email": "Karley_Dach@jasper.info",
+            "post_count": 10,
+            "activity_level": "medium"
+        },
+        {
+            "user_id": 7,
+            "name": "Kurtis Weissnat",
+            "email": "Telly.Hoeger@billy.biz",
+            "post_count": 10,
+            "activity_level": "medium"
+        },
+        {
+            "user_id": 8,
+            "name": "Nicholas Runolfsdottir V",
+            "email": "Sherwood@rosamond.me",
+            "post_count": 10,
+            "activity_level": "medium"
+        },
+        {
+            "user_id": 9,
+            "name": "Glenna Reichert",
+            "email": "Chaim_McDermott@dana.io",
+            "post_count": 10,
+            "activity_level": "medium"
+        },
+        {
+            "user_id": 10,
+            "name": "Clementina DuBuque",
+            "email": "Rey.Padberg@karina.biz",
+            "post_count": 10,
+            "activity_level": "medium"
+        }
+    ],
+    "metrics": {
+        "total_users": 10,
+        "average_posts": 10.0,
+        "most_active": {
+            "user_id": 1,
+            "name": "Leanne Graham",
+            "email": "Sincere@april.biz",
+            "post_count": 10,
+            "activity_level": "medium"
+        },
+        "inactive_users": []
+    }
+}
